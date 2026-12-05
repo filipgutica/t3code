@@ -361,8 +361,6 @@ overrides:
 
 packageExtensionsChecksum: sha256-18pwcgTDbqYFYAzCw8OfBYuC2btyq6aJSLhE/gjTJb4=
 
-pnpmfileChecksum: sha256-h8NLkl2dhhbQKbAHnoo4rQ3tYV96igLQxJ7la6dsbSc=
-
 patchedDependencies:
   '@alchemy.run/test@2.0.0-beta.85': 29c0539ea71d9cc372f0b16558640599beb9bc609605feb2a493da268d72713e
   '@clerk/expo-native-components@0.4.4': 7a808b92da8460750b85818552e13be3fb73d111691c7db76965970351e124e4
@@ -1382,8 +1380,8 @@ importers:
         specifier: 7.0.3
         version: 7.0.3(@types/node@24.12.4)(@volar/typescript@2.4.28(typescript@6.0.3))(@vue/language-core@3.3.12)(astro@7.3.5(@types/node@24.12.4)(@volar/typescript@2.4.28(typescript@6.0.3))(@vue/language-core@3.3.12)(aws4fetch@1.0.20)(idb-keyval@6.2.1)(ioredis@5.11.0(supports-color@8.1.1))(jiti@2.7.0)(terser@5.48.0)(typescript@6.0.3)(unrun@0.2.39)(vue-tsc@3.3.12(typescript@6.0.3))(yaml@2.9.0))(esbuild@0.28.2)(jiti@2.7.0)(supports-color@8.1.1)(terser@5.48.0)(typescript@6.0.3)(unrun@0.2.39)(vue-tsc@3.3.12(typescript@6.0.3))(vue@3.5.43(typescript@6.0.3))(yaml@2.9.0)
       '@filipgutica/ui':
-        specifier: 3.0.0
-        version: 3.0.0(vue@3.5.43(typescript@6.0.3))
+        specifier: 3.2.0
+        version: 3.2.0(vue@3.5.43(typescript@6.0.3))
       astro:
         specifier: ^7.0.3
         version: 7.3.5(@types/node@24.12.4)(@volar/typescript@2.4.28(typescript@6.0.3))(@vue/language-core@3.3.12)(aws4fetch@1.0.20)(idb-keyval@6.2.1)(ioredis@5.11.0(supports-color@8.1.1))(jiti@2.7.0)(terser@5.48.0)(typescript@6.0.3)(unrun@0.2.39)(vue-tsc@3.3.12(typescript@6.0.3))(yaml@2.9.0)
@@ -4730,8 +4728,8 @@ packages:
     resolution: {integrity: sha512-WFyFC183GdSvy/hKaLpP7JRd7DLI5CP/IAHgeg4A7JnRsqaeqRfjAVfjFVRDiMWUoBnkq3/dLSmYtTpMUazdwQ==}
     engines: {node: '>=22.12'}
 
-  '@filipgutica/ui@3.0.0':
-    resolution: {integrity: sha512-2RtfFASVfI5IzDv6FLMRDIiaKnRvpXAzeeU6j/BXBE2FCeBAHR0e6EWcjD1Yk88mfcDmB1ox6DlFB2nPbOe1+Q==}
+  '@filipgutica/ui@3.2.0':
+    resolution: {integrity: sha512-1IfAC+rqCnymOcJ7yEhUzqhjnLcAplSj/bjmDi+fPSFDTbndQFRIvj/qqkLinSwyAxFjlUCsjOjnMc6CuCCRGg==}
     engines: {node: '>=22.12'}
     peerDependencies:
       vue: ^3.5.0
@@ -13724,10 +13722,12 @@ packages:
   yuku-core@0.19.0:
     resolution: {integrity: sha512-kYK9e1XdfirNhkipzW0wmMcSWcVF/CWnuugodfVYRCUwvoBefweL9HzB96OiKEhsx78V5WbUxbJqlizMX869Qg==}
     engines: {node: '>=14.18.0'}
+    deprecated: 'Yuku is now one package with one core. Use "yuku" instead: https://yuku.fyi/javascript/. Existing installs keep working but get no more fixes.'
 
   yuku-parser@0.19.0:
     resolution: {integrity: sha512-XrBh9ZiQK5mJVRxZBAvD6LwRyAYrK3MFtH3+onyuxFL5hFD44EC3QOmIC1FjTj6H2MMwq46/NAI+NZxLZPZgxg==}
     engines: {node: '>=14.18.0'}
+    deprecated: 'Yuku is now one package with one core. Use "yuku" instead: https://yuku.fyi/javascript/. Existing installs keep working but get no more fixes.'
 
   zod-to-json-schema@3.25.2:
     resolution: {integrity: sha512-O/PgfnpT1xKSDeQYSCfRI5Gy3hPf91mKVDuYLUHZJMiDFptvP41MSnWofm8dnCm0256ZNfZIM7DSzuSMAFnjHA==}
@@ -15953,7 +15953,7 @@ snapshots:
     dependencies:
       jsonc-parser: 3.3.1
 
-  '@filipgutica/ui@3.0.0(vue@3.5.43(typescript@6.0.3))':
+  '@filipgutica/ui@3.2.0(vue@3.5.43(typescript@6.0.3))':
     dependencies:
       '@filipgutica/design-system': 1.0.39
       '@vueuse/core': 14.4.0(vue@3.5.43(typescript@6.0.3))
@@ -18657,7 +18657,7 @@ snapshots:
       '@oxc-project/runtime': 0.155.0
       '@oxc-project/types': 0.155.0
       lightningcss: 1.33.0
-      postcss: 8.5.30
+      postcss: 8.5.33
       yuku-parser: 0.19.0
     optionalDependencies:
       '@types/node': 24.12.4
